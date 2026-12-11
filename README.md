@@ -6,7 +6,7 @@
 
 Deterministic pump.fun paper-trading bot for the 6h replay sprint. It snipes
 one narrow launch shape — creator opening buy of 0.3–1.5 SOL, creator has
-not sold, at least 7 distinct buyers, at least 3.5 SOL real reserve, within
+not sold, at least 5 distinct buyers, at least 3.5 SOL real reserve, within
 25 slots of creation, sell flow under 20% of buy flow and price runup under
 50% — with a 0.03 SOL first stake. Only after half the position is banked
 at +35% may it add one 0.04 SOL surge stake into continued strength (price
